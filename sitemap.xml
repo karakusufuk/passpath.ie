@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://passpath.ie/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://passpath.ie/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://passpath.ie/about</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://passpath.ie/driving-test-questions</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://passpath.ie/guide/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/guide/driving-test-waiting-times</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/guide/learner-driver-rules</loc><lastmod>2026-12-25</lastmod></url>
@@ -21,6 +22,7 @@
 <url><loc>https://passpath.ie/practice/speed-limits</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/practice/stopping-distances</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/theory-test</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://passpath.ie/theory-test-questions</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://passpath.ie/tr/about</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/ur/about</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/pt/about</loc><lastmod>2026-12-25</lastmod></url>
@@ -61,11 +63,11 @@
 <url><loc>https://passpath.ie/pt/guide/theory-test-mistakes</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/hi/guide/theory-test-mistakes</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/ar/guide/theory-test-mistakes</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://passpath.ie/tr/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://passpath.ie/ur/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://passpath.ie/pt/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://passpath.ie/hi/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://passpath.ie/ar/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://passpath.ie/tr/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://passpath.ie/ur/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://passpath.ie/pt/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://passpath.ie/hi/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://passpath.ie/ar/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://passpath.ie/tr/learner-permit</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/ur/learner-permit</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://passpath.ie/pt/learner-permit</loc><lastmod>2026-12-25</lastmod></url>
